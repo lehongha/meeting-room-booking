@@ -1,0 +1,43 @@
+.room-card {
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: border-color 0.3s ease, transform 0.2s ease;
+  background: white;
+  margin-bottom: 1rem;
+}
+
+.room-card:hover {
+  border-color: #667eea;
+  transform: translateY(-2px);
+}
+
+.room-card.clickable {
+  cursor: pointer;
+}
+
+.room-card.selected {
+  border-color: #667eea;
+  background: #f7fafc;
+}
+
+.room-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 0.5rem;
+}
+
+.room-details {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+.room-capacity {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.room-floor {
+  color: #718096;
+}

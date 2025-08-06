@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "room-booking": {
+      "command": "node",
+      "args": ["C:\\Users\\SRV\\Desktop\\Room-booking\\mcp-server\\dist\\index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
